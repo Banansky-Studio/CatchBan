@@ -32,9 +32,9 @@ CatchBan 是专为创作者打造的视听素材工作台。从一键精准采�
 
 ### 1. One-Click Direct Capture of Ultra HD Videos / 超清视频一键直采
 
-It supports deep parsing of mainstream creative inspiration platforms: YouTube, Vimeo, Bilibili, XINPC, Digitaling, Xiaohongshu, Douyin, TikTok, Instagram and X (Twitter). Captured footage can reach up to 4K Ultra HD resolution and will be sorted together with local videos for unified management.
+It supports deep parsing of mainstream creative inspiration platforms: YouTube, Vimeo, Weixin Channels, Bilibili, XINPC, Digitaling, Xiaohongshu, Douyin, TikTok, Instagram and X (Twitter). Captured footage can reach up to 4K Ultra HD resolution and will be sorted together with local videos for unified management.
 
-深度解析 YouTube、Vimeo、B站、新片场、数英网、小红书、抖音、TikTok、 Instagram、X/Twitter等创作者核心灵感阵地。支持最高 4K超清画质，并将采集结果与本地视频统一归类管理。
+深度解析 YouTube、Vimeo、微信视频号、B站、新片场、数英网、小红书、抖音、TikTok、 Instagram、X/Twitter等创作者核心灵感阵地。支持最高 4K超清画质，并将采集结果与本地视频统一归类管理。
 
 ### 2. Customizable Download Formats & Resolution Options / 下载格式与画质选择
 
